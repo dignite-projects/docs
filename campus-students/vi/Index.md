@@ -66,6 +66,7 @@ Bạn có thể tự xác minh bằng thông tin của mình, không cần nhờ
 - Ca đêm kéo sang ngày hôm sau vẫn ghi thành một lần.
 - Khi thêm ca làm, bạn cũng có thể chạm vào **Giống lần trước** để điền sẵn nội dung lần trước rồi sửa lại.
 - Những ngày quên ghi, bạn có thể ghi bù sau bằng cách chạm vào ngày đó trong danh sách.
+- Khi thêm nơi làm thêm, hãy ghi luôn **Nội dung công việc**: chọn một mục trong danh sách hoặc nhập bằng tiếng Nhật. Trường dùng thông tin này để giải trình với Cục Quản lý Xuất nhập cảnh. Muốn thêm **Địa chỉ**, **Số điện thoại**, **Ngành nghề**, **Ngày bắt đầu làm** và **Ngày kết thúc hợp đồng**, hãy chạm vào **Nơi làm thêm của tôi** trên màn hình ghi việc làm hằng ngày, chạm vào nơi làm thêm đó, rồi chạm vào **Sửa**.
 
 **Ngày không đi làm:** chạm vào **Ghi việc làm hôm nay**, rồi chạm vào **Hôm nay tôi không đi làm**.
 

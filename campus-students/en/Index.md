@@ -66,6 +66,7 @@ At the bottom of the app, tap **Work**, then **Daily record**.
 - A night shift that goes past midnight is still one record.
 - When adding a shift, you can also tap **Same as last time** to fill in last time's details and then change them.
 - You can fill in days you forgot later: tap the day in the list.
+- When you add a workplace, also write **What you do**: pick one from the list or type it in Japanese. Your school uses it to explain your work to the immigration office. To add the **Address**, **Phone number**, **Type of business**, **First day of work** and **Last day of the contract**, tap **My workplaces** on the daily record screen, tap the workplace, then tap **Edit**.
 
 **Days without work:** tap **Record today's work**, then **I did not work today**.
 
