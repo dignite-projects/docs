@@ -46,8 +46,25 @@
           "path": "payslips.md"
         },
         {
+          "text": "資格外活動の確認（3か月ごと）",
+          "path": "work-activity-check.md"
+        },
+        {
           "text": "リマインダーと長期休業期間",
           "path": "work-log-settings.md"
+        }
+      ]
+    },
+    {
+      "text": "書類",
+      "items": [
+        {
+          "text": "書類の作成と管理",
+          "path": "documents.md"
+        },
+        {
+          "text": "学校情報",
+          "path": "school-profile.md"
         }
       ]
     },
